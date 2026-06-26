@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Connectors directory — browse and connect PostHog, X (Twitter) and Calendly integrations." />
+  <title>Connectors Directory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236d5efc'/%3E%3Cpath d='M9 16h14M16 9v14' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="7" fill="url(#bg)"/><path d="M9 16h14M16 9v14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><defs><linearGradient id="bg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#7c6cff"/><stop offset="1" stop-color="#4f8bff"/></linearGradient></defs></svg>
+        </span>
+        <span class="brand-text">Connectors</span>
+      </a>
+      <nav class="header-nav">
+        <a href="#connectors">Integrations</a>
+        <a href="#about">About</a>
+        <a class="ghost-btn" href="#connectors">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <span class="eyebrow">Integrations</span>
+      <h1>Connect your tools</h1>
+      <p class="lead">
+        Browse available connectors and link the services your team already uses.
+        Sync data, automate workflows and keep everything in one place.
+      </p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="#connectors">Browse connectors</a>
+        <a class="text-btn" href="#about">Learn more →</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><strong>3</strong><span>Connectors</span></div>
+        <div class="stat"><strong>3</strong><span>Categories</span></div>
+        <div class="stat"><strong>1-click</strong><span>Setup</span></div>
+      </div>
+    </section>
+
+    <section id="connectors" class="wrap connectors-section">
+      <div class="section-head">
+        <h2>Available connectors</h2>
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Search connectors…" aria-label="Search connectors" />
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="chip is-active" data-filter="all">All</button>
+            <button class="chip" data-filter="analytics">Analytics</button>
+            <button class="chip" data-filter="social">Social</button>
+            <button class="chip" data-filter="scheduling">Scheduling</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="grid" class="grid">
+
+        <!-- PostHog -->
+        <article class="card" data-category="analytics" data-name="posthog">
+          <div class="card-top">
+            <span class="logo" style="--brand:#f54e00">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M2 13.6V20h6.4L2 13.6Zm0-6.2V11l9 9h3.6L2 7.4Zm0-3.5L17.6 20H21l-1-1V13L8 1H4a2 2 0 0 0-2 2v.9Zm10.2-1L21 11.4V5.1L15.9 0h-6L20 10.1l-7.8-7.8ZM22 .9 22 0h-3.4L22 3.4V.9Z"/></svg>
+            </span>
+            <span class="status ok">Available</span>
+          </div>
+          <h3>PostHog</h3>
+          <p class="card-desc">Product analytics, session replay and feature flags. Sync events, funnels and cohorts straight into your workspace.</p>
+          <ul class="meta">
+            <li><span>Category</span><b>Analytics</b></li>
+            <li><span>Auth</span><b>API key</b></li>
+            <li><span>Sync</span><b>Real-time</b></li>
+          </ul>
+          <div class="card-foot">
+            <button class="connect-btn" data-connector="PostHog">Connect</button>
+            <a class="docs-link" href="https://posthog.com/docs" target="_blank" rel="noopener">Docs ↗</a>
+          </div>
+        </article>
+
+        <!-- X (Twitter) -->
+        <article class="card" data-category="social" data-name="x twitter">
+          <div class="card-top">
+            <span class="logo" style="--brand:#1d9bf0;color:#e7e9ea">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.657l-5.214-6.817-5.966 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>
+            </span>
+            <span class="status ok">Available</span>
+          </div>
+          <h3>X <span class="subtle">(Twitter)</span></h3>
+          <p class="card-desc">Post tweets, monitor mentions and pull engagement metrics. Connect your X account to automate social workflows.</p>
+          <ul class="meta">
+            <li><span>Category</span><b>Social</b></li>
+            <li><span>Auth</span><b>OAuth 2.0</b></li>
+            <li><span>Sync</span><b>Webhooks</b></li>
+          </ul>
+          <div class="card-foot">
+            <button class="connect-btn" data-connector="X (Twitter)">Connect</button>
+            <a class="docs-link" href="https://developer.x.com/en/docs" target="_blank" rel="noopener">Docs ↗</a>
+          </div>
+        </article>
+
+        <!-- Calendly -->
+        <article class="card" data-category="scheduling" data-name="calendly">
+          <div class="card-top">
+            <span class="logo" style="--brand:#006bff">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 2.5v4M16 2.5v4"/><circle cx="12" cy="14.5" r="2.2" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="status ok">Available</span>
+          </div>
+          <h3>Calendly</h3>
+          <p class="card-desc">Automated scheduling. Sync booked events, invitee details and availability to keep your calendar workflows in lockstep.</p>
+          <ul class="meta">
+            <li><span>Category</span><b>Scheduling</b></li>
+            <li><span>Auth</span><b>OAuth 2.0</b></li>
+            <li><span>Sync</span><b>Webhooks</b></li>
+          </ul>
+          <div class="card-foot">
+            <button class="connect-btn" data-connector="Calendly">Connect</button>
+            <a class="docs-link" href="https://developer.calendly.com" target="_blank" rel="noopener">Docs ↗</a>
+          </div>
+        </article>
+
+      </div>
+      <p id="empty" class="empty" hidden>No connectors match your search.</p>
+    </section>
+
+    <section id="about" class="wrap about-section">
+      <h2>How it works</h2>
+      <p>
+        Pick a connector, authenticate with the service, and your data starts flowing.
+        Each integration handles its own sync so you can focus on the work, not the plumbing.
+      </p>
+      <div class="about-grid">
+        <div class="about-item"><h4>Secure auth</h4><p>Connect via API keys or OAuth — credentials are exchanged directly with each provider.</p></div>
+        <div class="about-item"><h4>Fast sync</h4><p>Real-time events and webhooks keep your data fresh without manual refreshes.</p></div>
+        <div class="about-item"><h4>One place</h4><p>Manage every connection from a single directory and switch tools whenever you need.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Connectors Directory</span>
+      <span class="muted">PostHog · X (Twitter) · Calendly</span>
+    </div>
+  </footer>
+
+  <!-- Connect demo dialog -->
+  <dialog id="connect-dialog" class="dialog">
+    <form method="dialog">
+      <h3 id="dialog-title">Connect</h3>
+      <p class="dialog-body" id="dialog-body">This is a demo flow. In a real app you would be redirected to authenticate.</p>
+      <div class="dialog-actions">
+        <button value="cancel" class="text-btn">Close</button>
+        <button value="ok" class="primary-btn">Got it</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>
